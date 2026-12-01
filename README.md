@@ -16,7 +16,7 @@ The template provides a basic structure and formatting to help fellow students g
 ## Usage
 
 1. Clone or download this repository.
-2. Open `bachelorarbeit.typ` in [Typst](ht://typst.app/) in an IDE of your choice. I use Visual Studio Code and installed The `Tinymist` extention.
+2. Open `bachelorarbeit.typ` in [Typst](ht://typst.app/) in an IDE of your choice. I use `Visual Studio Code and installed the `Tinymist` extention.
 4. Customize the placeholders with your personal and thesis information.
 5. Add your references to `citations.bib`.
 6. Compile your document to PDF.
